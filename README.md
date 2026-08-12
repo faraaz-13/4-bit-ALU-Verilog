@@ -1,49 +1,57 @@
 <div align="center">
 
-# ⚡ 4-BIT ALU USING VERILOG HDL
+# ⚡ 4-BIT ALU USING VERILOG HDL ⚡
 
-### 🧠 Arithmetic • Logic • MUX • RTL • Verification
+### Arithmetic • Logic • MUX • RTL • Functional Verification
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=700&lines=My+First+VLSI+RTL+Design+Project;Designed+with+Verilog+HDL;Simulated+with+Icarus+Verilog;Verified+with+16%2F16+Tests+Passed;Waveform+Verified+using+EPWave" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=750&lines=Welcome+to+my+first+VLSI+RTL+project;4-Bit+Arithmetic+Logic+Unit;Designed+using+Verilog+HDL;Simulated+using+Icarus+Verilog;Waveform+verified+using+EPWave;16%2F16+Functional+Tests+Passed" />
 
 <br>
 
-![Verilog](https://img.shields.io/badge/Verilog-HDL-blue)
-![RTL Design](https://img.shields.io/badge/Design-RTL-orange)
-![Simulation](https://img.shields.io/badge/Simulation-Icarus%20Verilog-green)
+![Verilog](https://img.shields.io/badge/HDL-Verilog-blue)
+![RTL](https://img.shields.io/badge/Design-RTL-orange)
+![Simulation](https://img.shields.io/badge/Simulator-Icarus%20Verilog-green)
 ![Waveform](https://img.shields.io/badge/Waveform-EPWave-purple)
-![Tests](https://img.shields.io/badge/Tests-16%2F16%20PASSED-success)
+![Verification](https://img.shields.io/badge/Verification-16%2F16%20PASSED-success)
+![GitHub](https://img.shields.io/badge/Repository-GitHub-black)
 
 <br><br>
 
-### 👩‍💻 Shaik Zaiba Faraaz
+## 👩‍💻 SHAIK ZAIBA FARAAZ
 
-**B.Tech Electronics & Communication Engineering**
+### B.Tech — Electronics & Communication Engineering
+
+**My First VLSI RTL Design Project**
 
 </div>
 
 ---
 
-## 🧩 PROJECT AT A GLANCE
+# 📌 PROJECT OVERVIEW
+
+This project implements a **4-bit Arithmetic Logic Unit (ALU)** using
+Verilog HDL.
+
+The ALU is designed to perform both **arithmetic and logical
+operations** based on a 3-bit operation-selection input.
+
+The project covers the complete basic RTL design and verification flow:
 
 ```text
-╔══════════════════════════════════════════════════════════════╗
-║                       4-BIT ALU                             ║
-╠══════════════════════════════════════════════════════════════╣
-║                                                              ║
-║  INPUTS                    CONTROL                 OUTPUT    ║
-║                                                              ║
-║  A[3:0] ───────┐                              ┌────────────┐ ║
-║                │                              │            │ ║
-║  B[3:0] ───────┼──────►  4-BIT ALU  ─────────► RESULT[3:0]│ ║
-║                │                              │            │ ║
-║  OP[2:0] ──────┘                              └─────┬──────┘ ║
-║                                                     │        ║
-║                                           CARRY_BORROW        ║
-║                                                              ║
-╠══════════════════════════════════════════════════════════════╣
-║                                                              ║
-║  000 → ADD       001 → SUB       010 → AND                 ║
-║  011 → OR        100 → XOR                                  ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
+Specification
+      ↓
+RTL Design
+      ↓
+Verilog HDL
+      ↓
+Functional Testbench
+      ↓
+Icarus Verilog Simulation
+      ↓
+Automatic PASS/FAIL Verification
+      ↓
+VCD Waveform Generation
+      ↓
+EPWave Analysis
+      ↓
+Documentation
