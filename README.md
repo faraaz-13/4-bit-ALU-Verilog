@@ -2,15 +2,9 @@
 
 <p align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=4-BIT%20ALU&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%">
+# 🔷 4-BIT ARITHMETIC LOGIC UNIT
 
-</p>
-
-<p align="center">
-
-## 👋 WELCOME TO MY FIRST VLSI PROJECT
-
-### **4-Bit Arithmetic Logic Unit Using Verilog HDL**
+### My First VLSI RTL Design Project
 
 **Designed • Simulated • Verified**
 
@@ -18,89 +12,120 @@
 
 </p>
 
-<p align="center">
-
-<img src="https://img.shields.io/badge/Project-First%20VLSI%20Project-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/HDL-Verilog-purple?style=for-the-badge">
-<img src="https://img.shields.io/badge/Simulation-Icarus%20Verilog-orange?style=for-the-badge">
-<img src="https://img.shields.io/badge/Verification-16%2F16%20PASSED-brightgreen?style=for-the-badge">
-<img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge">
-
-</p>
-
 ---
 
-# 📑 TABLE OF CONTENTS
+## 📌 PROJECT OVERVIEW
 
-- [1. Project Overview](#1-project-overview)
-- [2. Problem Statement](#2-problem-statement)
-- [3. Project Objectives](#3-project-objectives)
-- [4. What is an ALU](#4-what-is-an-alu)
-- [5. ALU Architecture](#5-alu-architecture)
-- [6. Input and Output Specification](#6-input-and-output-specification)
-- [7. Arithmetic Unit](#7-arithmetic-unit)
-- [8. Addition](#8-addition)
-- [9. Subtraction](#9-subtraction)
-- [10. Logical Unit](#10-logical-unit)
-- [11. AND Operation](#11-and-operation)
-- [12. OR Operation](#12-or-operation)
-- [13. XOR Operation](#13-xor-operation)
-- [14. MUX and Operation Selection](#14-mux-and-operation-selection)
-- [15. Complete Operation Table](#15-complete-operation-table)
-- [16. Truth Tables](#16-truth-tables)
-- [17. RTL Design](#17-rtl-design)
-- [18. Testbench](#18-testbench)
-- [19. Verification Methodology](#19-verification-methodology)
-- [20. Verification Flowchart](#20-verification-flowchart)
-- [21. Test Cases](#21-test-cases)
-- [22. Automatic Verification Result](#22-automatic-verification-result)
-- [23. Simulation](#23-simulation)
-- [24. Waveform Verification](#24-waveform-verification)
-- [25. Tools Used](#25-tools-used)
-- [26. Project Structure](#26-project-structure)
-- [27. Design Report](#27-design-report)
-- [28. Learning Outcomes](#28-learning-outcomes)
-- [29. Future Improvements](#29-future-improvements)
-- [30. Project Status](#30-project-status)
-- [31. About Me](#31-about-me)
-- [32. Conclusion](#32-conclusion)
+This project implements a **4-bit Arithmetic Logic Unit (ALU)** using Verilog HDL.
 
----
+The ALU performs both arithmetic and logical operations based on a
+3-bit operation-selection input.
 
-# 1. PROJECT OVERVIEW
+### Implemented Operations
 
-This project presents the design and functional verification of a **4-bit Arithmetic Logic Unit (ALU)** using **Verilog HDL**.
-
-The ALU accepts two 4-bit binary inputs and performs arithmetic and logical operations according to a 3-bit operation-selection signal.
-
-The implemented operations are:
-
-- Addition
-- Subtraction
-- AND
-- OR
-- XOR
+- ➕ Addition
+- ➖ Subtraction
+- 🔗 AND
+- 🔗 OR
+- 🔗 XOR
 
 The project also includes:
 
 - MUX-based operation selection
 - Functional verification
 - Automatic PASS/FAIL checking
+- 16 functional test cases
 - VCD waveform generation
-- EPWave waveform analysis
-- GitHub-based project documentation
+- EPWave waveform verification
+- GitHub documentation
+- Design report
 
 ---
 
-# 2. PROBLEM STATEMENT
+# 📑 TABLE OF CONTENTS
 
-The objective of this project is to design a compact **4-bit ALU** capable of performing multiple arithmetic and logical operations using Verilog HDL.
+1. [Problem Statement](#1-problem-statement)
+2. [Project Objectives](#2-project-objectives)
+3. [What is an ALU](#3-what-is-an-alu)
+4. [System Block Diagram](#4-system-block-diagram)
+5. [ALU Architecture](#5-alu-architecture)
+6. [Input and Output Specification](#6-input-and-output-specification)
+7. [ALU Operation Selection](#7-alu-operation-selection)
+8. [Arithmetic Operations](#8-arithmetic-operations)
+9. [Addition](#9-addition)
+10. [Subtraction](#10-subtraction)
+11. [Logical Operations](#11-logical-operations)
+12. [AND Operation](#12-and-operation)
+13. [OR Operation](#13-or-operation)
+14. [XOR Operation](#14-xor-operation)
+15. [Truth Tables](#15-truth-tables)
+16. [Complete Operation Table](#16-complete-operation-table)
+17. [ALU Working Flow Diagram](#17-alu-working-flow-diagram)
+18. [RTL Design](#18-rtl-design)
+19. [Testbench](#19-testbench)
+20. [Verification Flow Diagram](#20-verification-flow-diagram)
+21. [Functional Test Cases](#21-functional-test-cases)
+22. [Automatic Verification](#22-automatic-verification)
+23. [Simulation Flow](#23-simulation-flow)
+24. [Waveform Verification](#24-waveform-verification)
+25. [Tools Used](#25-tools-used)
+26. [Project Structure](#26-project-structure)
+27. [Design Report](#27-design-report)
+28. [Learning Outcomes](#28-learning-outcomes)
+29. [Future Improvements](#29-future-improvements)
+30. [Project Status](#30-project-status)
+31. [Conclusion](#31-conclusion)
+32. [About Me](#32-about-me)
 
-The design must provide:
+---
+
+# 1. PROBLEM STATEMENT
+
+Design and simulate a **4-bit Arithmetic Logic Unit (ALU)** capable of
+performing arithmetic and logical operations.
+
+The ALU must support:
+
+- 4-bit addition
+- 4-bit subtraction
+- Bitwise AND
+- Bitwise OR
+- Bitwise XOR
+- MUX-based operation selection
+- Functional verification
+- Simulation waveform verification
+
+---
+
+# 2. PROJECT OBJECTIVES
+
+The main objectives of this project are:
 
 ```text
-A[3:0] + B[3:0] + OP[2:0]
-              ↓
-           4-BIT ALU
-              ↓
-      RESULT[3:0]
+┌─────────────────────────────────────────────┐
+│              PROJECT OBJECTIVES             │
+├─────────────────────────────────────────────┤
+│                                             │
+│ ✓ Design a 4-bit ALU                       │
+│                                             │
+│ ✓ Implement Addition                        │
+│                                             │
+│ ✓ Implement Subtraction                     │
+│                                             │
+│ ✓ Implement AND                             │
+│                                             │
+│ ✓ Implement OR                              │
+│                                             │
+│ ✓ Implement XOR                             │
+│                                             │
+│ ✓ Use OP[2:0] for operation selection       │
+│                                             │
+│ ✓ Develop a functional testbench            │
+│                                             │
+│ ✓ Perform automatic PASS/FAIL checking      │
+│                                             │
+│ ✓ Generate simulation waveforms             │
+│                                             │
+│ ✓ Verify the design using EPWave            │
+│                                             │
+└─────────────────────────────────────────────┘
