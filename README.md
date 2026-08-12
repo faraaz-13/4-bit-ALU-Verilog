@@ -2,21 +2,33 @@
 
 # ⚡ 4-BIT ALU USING VERILOG HDL
 
-### Arithmetic Logic Unit | RTL Design | Functional Verification
+### 🧮 Arithmetic Logic Unit | 🔧 RTL Design | 🧪 Functional Verification
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=700&center=true&vCenter=true&width=800&lines=Welcome+to+my+VLSI+Project;My+First+RTL+Design+Project;4-Bit+Arithmetic+Logic+Unit;ADD+%7C+SUB+%7C+AND+%7C+OR+%7C+XOR;16%2F16+Functional+Tests+Passed" alt="Typing Animation">
+---
 
-<br><br>
+## 🚀 MY FIRST VLSI RTL PROJECT
 
 ### Designed & Verified by
 
-# SHAIK ZAIBA FARAAZ
+# ⭐ SHAIK ZAIBA FARAAZ ⭐
 
 **B.Tech – Electronics & Communication Engineering**
 
-</div>
+---
+
+### 🔥 PROJECT HIGHLIGHTS
+
+| 🧩 RTL Design | ➕ Arithmetic | 🔵 Logic | 🔀 MUX |
+|:---:|:---:|:---:|:---:|
+| ✅ | ✅ | ✅ | ✅ |
+
+| 🧪 Testbench | 🤖 Auto Verification | 🌊 Waveform | 🏆 Result |
+|:---:|:---:|:---:|:---:|
+| ✅ | ✅ | ✅ | **16/16 PASS** |
 
 ---
+
+</div>
 
 # 📌 Project Status
 
@@ -30,7 +42,7 @@
 | Automatic PASS/FAIL Verification | ✅ Completed |
 | VCD Waveform Generation | ✅ Completed |
 | EPWave Waveform Analysis | ✅ Completed |
-| Functional Tests | ✅ 16/16 Passed |
+| Functional Tests | 🏆 **16/16 Passed** |
 | GitHub Documentation | ✅ Completed |
 
 ---
@@ -39,9 +51,10 @@
 
 An **Arithmetic Logic Unit (ALU)** is a fundamental combinational
 digital circuit used in processors, microcontrollers, CPUs and other
-digital systems.
+digital systems to perform arithmetic and logical operations.
 
-In this project, a **4-bit ALU** was designed using **Verilog HDL**.
+In this project, a **4-bit ALU** was designed and verified using
+**Verilog HDL**.
 
 The ALU accepts two 4-bit operands:
 
@@ -52,21 +65,21 @@ and a 3-bit operation-select signal:
 
 - `OP[2:0]`
 
-Based on the value of `OP`, the ALU performs one of five operations:
+Based on the value of `OP`, the ALU performs five operations:
 
-1. Addition
-2. Subtraction
-3. AND
-4. OR
-5. XOR
+1. ➕ Addition
+2. ➖ Subtraction
+3. 🔵 AND
+4. 🟢 OR
+5. 🟣 XOR
 
 The selected operation produces:
 
 - `RESULT[3:0]`
 - `CARRY_BORROW`
 
-The design was simulated using **Icarus Verilog**, and the resulting
-waveform was analyzed using **EPWave**.
+The design was simulated using **Icarus Verilog** in **EDA Playground**,
+and the generated VCD waveform was analyzed using **EPWave**.
 
 ---
 
@@ -132,7 +145,7 @@ The main objectives of this project are:
 | Waveform Format | VCD |
 | Verification Method | Functional Testbench |
 | Test Cases | 16 |
-| Final Result | 16/16 Passed |
+| Final Result | 🏆 **16/16 Passed** |
 
 ---
 
@@ -142,11 +155,11 @@ The `OP[2:0]` signal determines which operation is performed.
 
 | OP[2:0] | Operation | Type | Function |
 |:---:|---|---|---|
-| `000` | ADD | Arithmetic | `A + B` |
-| `001` | SUB | Arithmetic | `A - B` |
-| `010` | AND | Logical | `A & B` |
-| `011` | OR | Logical | `A \| B` |
-| `100` | XOR | Logical | `A ^ B` |
+| `000` | ➕ ADD | Arithmetic | `A + B` |
+| `001` | ➖ SUB | Arithmetic | `A - B` |
+| `010` | 🔵 AND | Logical | `A & B` |
+| `011` | 🟢 OR | Logical | `A \| B` |
+| `100` | 🟣 XOR | Logical | `A ^ B` |
 | `101` | Reserved | — | — |
 | `110` | Reserved | — | — |
 | `111` | Reserved | — | — |
